@@ -1,0 +1,122 @@
+[
+  {
+    "id": "q01",
+    "question": "What is the FAFSA and why do students file it?",
+    "expected_doc_ids": ["fafsa_basics"],
+    "keywords": ["federal", "financial aid", "grants", "loans"]
+  },
+  {
+    "id": "q02",
+    "question": "When does the FAFSA typically open each year?",
+    "expected_doc_ids": ["fafsa_basics"],
+    "keywords": ["october 1"]
+  },
+  {
+    "id": "q03",
+    "question": "What is the difference between subsidized and unsubsidized federal loans?",
+    "expected_doc_ids": ["subsidized_unsubsidized_loans"],
+    "keywords": ["financial need", "interest", "government pays"]
+  },
+  {
+    "id": "q04",
+    "question": "Who pays interest on unsubsidized loans while you are in school?",
+    "expected_doc_ids": ["subsidized_unsubsidized_loans"],
+    "keywords": ["you", "student", "responsible"]
+  },
+  {
+    "id": "q05",
+    "question": "Should I take federal or private student loans first?",
+    "expected_doc_ids": ["federal_vs_private_loans"],
+    "keywords": ["federal", "first"]
+  },
+  {
+    "id": "q06",
+    "question": "What is the grace period for federal Direct Loans?",
+    "expected_doc_ids": ["grace_period_deferment", "subsidized_unsubsidized_loans"],
+    "keywords": ["six months", "6 months"]
+  },
+  {
+    "id": "q07",
+    "question": "What is Public Service Loan Forgiveness?",
+    "expected_doc_ids": ["loan_forgiveness"],
+    "keywords": ["120", "qualifying", "public service"]
+  },
+  {
+    "id": "q08",
+    "question": "How many qualifying payments are needed for PSLF?",
+    "expected_doc_ids": ["loan_forgiveness"],
+    "keywords": ["120"]
+  },
+  {
+    "id": "q09",
+    "question": "What is a Federal Pell Grant?",
+    "expected_doc_ids": ["pell_grants"],
+    "keywords": ["grant", "repaid", "undergraduate", "financial need"]
+  },
+  {
+    "id": "q10",
+    "question": "Do Pell Grants need to be repaid?",
+    "expected_doc_ids": ["pell_grants"],
+    "keywords": ["not", "no", "repay"]
+  },
+  {
+    "id": "q11",
+    "question": "What is Federal Work-Study?",
+    "expected_doc_ids": ["work_study"],
+    "keywords": ["part-time", "job", "earn"]
+  },
+  {
+    "id": "q12",
+    "question": "What are income-driven repayment plans?",
+    "expected_doc_ids": ["repayment_plans"],
+    "keywords": ["income", "payment"]
+  },
+  {
+    "id": "q13",
+    "question": "What happens if I default on federal student loans?",
+    "expected_doc_ids": ["repayment_plans"],
+    "keywords": ["default", "garnishment", "credit"]
+  },
+  {
+    "id": "q14",
+    "question": "What is deferment on student loans?",
+    "expected_doc_ids": ["grace_period_deferment"],
+    "keywords": ["postpone", "payments"]
+  },
+  {
+    "id": "q15",
+    "question": "How can I spot a student loan scam?",
+    "expected_doc_ids": ["student_loan_scams_ftc"],
+    "keywords": ["upfront fee", "scam", "fsa id"]
+  },
+  {
+    "id": "q16",
+    "question": "Should I pay upfront fees for loan forgiveness help?",
+    "expected_doc_ids": ["student_loan_scams_ftc"],
+    "keywords": ["no", "not", "legitimate", "fee"]
+  },
+  {
+    "id": "q17",
+    "question": "What is the Student Aid Index?",
+    "expected_doc_ids": ["fafsa_basics"],
+    "keywords": ["sai", "student aid index", "efc"]
+  },
+  {
+    "id": "q18",
+    "question": "What is a Master Promissory Note?",
+    "expected_doc_ids": ["budgeting_borrowing"],
+    "keywords": ["promissory", "mpn", "repayment"]
+  },
+  {
+    "id": "q19",
+    "question": "What is exit counseling for student loans?",
+    "expected_doc_ids": ["budgeting_borrowing"],
+    "keywords": ["exit counseling", "leave school"]
+  },
+  {
+    "id": "q20",
+    "question": "Can graduate students get Direct Unsubsidized Loans?",
+    "expected_doc_ids": ["subsidized_unsubsidized_loans"],
+    "keywords": ["graduate", "unsubsidized"]
+  }
+]
